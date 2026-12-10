@@ -1,0 +1,14 @@
+{
+  "name": "chaibackend",
+  "version": "1.0.0",
+  "description": "basic app to develope",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "aniket",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
